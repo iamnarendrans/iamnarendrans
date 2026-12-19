@@ -2,7 +2,7 @@
 
 <h3 align="center">A Product Folk from India</h3>
 
-- 🌱 Working on **Wireless Communication stakcs**
+- 🌱 Working on **Wireless stack**
 
 - 👯 I’m looking to collaborate on **Electronics, IoT and Linux**
 
